@@ -179,6 +179,71 @@ body {
 }
 .card-link:hover { transform: translateY(-2px); }
 
+/* ---------- The Big Book ---------- */
+.book .intro { margin-bottom: 2rem; }
+.toc {
+  background: #fff;
+  border: 3px solid var(--gold);
+  border-radius: 18px;
+  padding: 1.25rem 1.5rem 1.25rem 1rem;
+  box-shadow: 0 6px 0 var(--gold-deep);
+  margin-bottom: 2.5rem;
+}
+.toc h2 { margin: 0 0 0.5rem 0.5rem; color: var(--ruby); }
+.toc ol { margin: 0; padding-left: 2.2rem; }
+.toc li { margin: 0.3rem 0; }
+.toc a { color: var(--sky); text-decoration: none; font-weight: bold; }
+.toc a:hover { text-decoration: underline; }
+
+.chapter {
+  background: #fff;
+  border-radius: 18px;
+  padding: 1.5rem 1.75rem;
+  margin: 1.75rem 0;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+  scroll-margin-top: 1rem;
+}
+.chapter-title {
+  color: var(--ruby);
+  margin: 0 0 0.25rem;
+  font-size: 1.6rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.ch-num {
+  background: var(--gold);
+  color: #fff;
+  font-size: 1rem;
+  min-width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 0 var(--gold-deep);
+}
+.chapter-sub { margin: 0 0 1rem 2.6rem; font-style: italic; color: #8a8095; }
+
+.teaching {
+  border-left: 5px solid var(--sky);
+  background: #f6f8ff;
+  border-radius: 0 12px 12px 0;
+  padding: 0.85rem 1.1rem;
+  margin: 0.9rem 0;
+}
+.t-quote { margin: 0; font-size: 1.08rem; }
+.t-source { margin: 0.4rem 0 0; font-size: 0.85rem; color: #6a6072; }
+
+.reflection {
+  margin: 1.1rem 0 0;
+  font-style: italic;
+  color: var(--ruby);
+  font-size: 1.05rem;
+}
+.to-top { text-align: center; margin-top: 2rem; }
+.to-top a { color: var(--sky); font-weight: bold; text-decoration: none; }
+
 /* ---------- Footer ---------- */
 .footer { text-align: center; padding: 2rem 1.5rem; color: #8a8095; }
 
