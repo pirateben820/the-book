@@ -1,0 +1,188 @@
+/* The Book — a warm, friendly, kid-readable stylesheet */
+
+:root {
+  --gold: #f4b942;
+  --gold-deep: #e08e0b;
+  --ruby: #b5274a;
+  --ruby-soft: #fce4ea;
+  --ink: #2b2331;
+  --cream: #fff9f0;
+  --sky: #6c8ad6;
+  --max: 760px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", "Comic Sans MS", system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--cream);
+  line-height: 1.65;
+  font-size: 18px;
+}
+
+/* ---------- Hero (home page) ---------- */
+.hero {
+  position: relative;
+  text-align: center;
+  padding: 4rem 1.5rem 3.5rem;
+  background: radial-gradient(circle at 50% 30%, #4a3a7a 0%, #2b2331 70%);
+  color: #fff;
+  overflow: hidden;
+}
+.hero .stars {
+  position: absolute; inset: 0;
+  background-image:
+    radial-gradient(2px 2px at 20% 30%, #fff, transparent),
+    radial-gradient(2px 2px at 70% 20%, #fff, transparent),
+    radial-gradient(1px 1px at 40% 60%, #fff, transparent),
+    radial-gradient(1.5px 1.5px at 85% 70%, #fff, transparent),
+    radial-gradient(1px 1px at 60% 80%, #fff, transparent);
+  opacity: 0.7;
+}
+.hero h1 {
+  position: relative;
+  font-size: 3.4rem;
+  margin: 0;
+  color: var(--gold);
+  text-shadow: 0 3px 0 var(--gold-deep), 0 6px 18px rgba(0,0,0,0.4);
+}
+.subtitle {
+  position: relative;
+  font-size: 1.15rem;
+  margin: 0.75rem auto 0;
+  max-width: 30rem;
+  opacity: 0.95;
+}
+
+/* ---------- Page header (inner pages) ---------- */
+.page-header {
+  text-align: center;
+  padding: 2.5rem 1.5rem 1.5rem;
+  background: linear-gradient(180deg, var(--gold) 0%, var(--gold-deep) 100%);
+  color: #fff;
+}
+.page-header h1 { margin: 0.5rem 0 0; font-size: 2.4rem; text-shadow: 0 2px 6px rgba(0,0,0,0.25); }
+.page-header .subtitle { color: #fff; }
+.back {
+  display: inline-block;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  background: rgba(0,0,0,0.18);
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+}
+.back:hover { background: rgba(0,0,0,0.32); }
+
+/* ---------- Layout ---------- */
+.container { max-width: var(--max); margin: 0 auto; padding: 2rem 1.5rem 3rem; }
+.welcome p, .intro { font-size: 1.1rem; }
+.intro { background: var(--ruby-soft); padding: 1.25rem 1.5rem; border-radius: 16px; }
+
+/* ---------- Home cards ---------- */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+.card {
+  display: block;
+  text-decoration: none;
+  color: var(--ink);
+  background: #fff;
+  border: 3px solid var(--gold);
+  border-radius: 20px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 6px 0 var(--gold-deep);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.card:hover { transform: translateY(-4px); box-shadow: 0 10px 0 var(--gold-deep); }
+.card-emoji { font-size: 2.5rem; display: block; }
+.card h2 { margin: 0.5rem 0 0.35rem; color: var(--ruby); }
+.card p { margin: 0; font-size: 0.98rem; }
+
+/* ---------- Story ---------- */
+.story p { margin: 1.1rem 0; }
+.dropcap::first-letter {
+  font-size: 3.4rem;
+  font-weight: bold;
+  color: var(--ruby);
+  float: left;
+  line-height: 0.8;
+  margin: 0.1rem 0.6rem 0 0;
+}
+.characters { background: #fff; border-radius: 16px; padding: 1rem 1.5rem 1rem 2.5rem; border: 2px dashed var(--gold); }
+.characters li { margin: 0.5rem 0; }
+.lesson, blockquote.lesson {
+  border-left: 6px solid var(--ruby);
+  background: var(--ruby-soft);
+  margin: 1.5rem 0;
+  padding: 1rem 1.5rem;
+  border-radius: 0 14px 14px 0;
+  font-size: 1.12rem;
+}
+.the-end { text-align: center; font-size: 1.4rem; color: var(--ruby); font-weight: bold; margin: 2.5rem 0; }
+
+/* ---------- Wisdom grid ---------- */
+.wisdom-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.75rem;
+}
+.wisdom-card {
+  background: #fff;
+  border-radius: 18px;
+  padding: 1.25rem 1.4rem;
+  border-top: 6px solid var(--sky);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.07);
+}
+.wisdom-card h2 { margin: 0 0 0.5rem; font-size: 1.2rem; }
+.wisdom-card blockquote { margin: 0; font-style: italic; font-size: 1.05rem; }
+.wisdom-card cite { display: block; margin-top: 0.6rem; font-size: 0.85rem; color: #6a6072; font-style: normal; }
+
+/* ---------- Texts list ---------- */
+.texts-list { list-style: none; padding: 0; }
+.texts-list li {
+  background: #fff;
+  border-radius: 16px;
+  padding: 1.25rem 1.5rem;
+  margin: 1rem 0;
+  border-left: 6px solid var(--gold);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+}
+.texts-list h2 { margin: 0 0 0.35rem; font-size: 1.3rem; color: var(--ruby); }
+.texts-list a { color: var(--sky); font-weight: bold; }
+.note {
+  margin-top: 2rem;
+  background: var(--ruby-soft);
+  border-radius: 16px;
+  padding: 1.25rem 1.5rem;
+}
+.note h3 { margin-top: 0; }
+
+/* ---------- Nav between pages ---------- */
+.story-nav { margin-top: 2.5rem; text-align: center; }
+.card-link {
+  display: inline-block;
+  background: var(--ruby);
+  color: #fff;
+  text-decoration: none;
+  padding: 0.7rem 1.4rem;
+  border-radius: 999px;
+  font-weight: bold;
+  box-shadow: 0 4px 0 #8a1d39;
+}
+.card-link:hover { transform: translateY(-2px); }
+
+/* ---------- Footer ---------- */
+.footer { text-align: center; padding: 2rem 1.5rem; color: #8a8095; }
+
+@media (max-width: 480px) {
+  .hero h1 { font-size: 2.6rem; }
+  body { font-size: 17px; }
+}
