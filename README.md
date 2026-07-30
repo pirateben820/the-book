@@ -17,6 +17,20 @@ no installation needed.
 | `wisdom.html` | Kind words about treating others well, from many faiths & cultures |
 | `texts.html` | Free, legal links to the real, complete holy books |
 | `style.css` | The colours and look of the book |
+| `cool.js` | The stars, the scroll effects, the little bit of sparkle |
+
+## Keeping a copy on Gitea
+
+If you host your own [Gitea](https://about.gitea.com/), you can put this whole
+repository — every branch, every tag — on it with one command:
+
+```bash
+GITEA_URL=https://gitea.example.com GITEA_OWNER=yourname GITEA_TOKEN=xxxx \
+  scripts/gitea-push.sh
+```
+
+See [`docs/gitea.md`](docs/gitea.md) for the full walkthrough, including how to
+get a token and how to let Gitea mirror this repository automatically.
 
 ## About copyright (important & honest)
 
